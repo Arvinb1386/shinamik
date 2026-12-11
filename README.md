@@ -2,6 +2,10 @@
 
 # Shinamik (`shinamik.ir`)
 
+<p align="center">
+  <strong>English</strong> | <a href="README.fa.md">فارسی</a>
+</p>
+
 **Full-Stack E-Commerce Platform, Admin & Financial Suite, and AI Shopping Assistant**
 
 [![Website](https://img.shields.io/badge/Live%20Site-shinamik.ir-2ea44f?style=for-the-badge)](https://shinamik.ir)
